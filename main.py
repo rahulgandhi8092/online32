@@ -105,11 +105,11 @@ def refresh_single_token(current_token, decryption_key):
         'User-Agent': 'okhttp/3.12.1', 'Accept-Encoding': 'gzip',
         'Content-Type': 'application/x-www-form-urlencoded', 'x-cpuarch': 'aarch64',
         'x-devicetype': 'google Pixel 5', 'x-sdk-ver': '28', 'x-app-name': 'olaparty',
-        'x-simciso': 'in', 'x-client-net': '1', 'x-app-lastver': '55201', 'x-lang': 'en_in',
-        'x-app-ver': '55201', 'x-app-real-ver': '55201', 'x-os-ver': '16', 'x-ostype': 'android',
+        'x-simciso': 'in', 'x-client-net': '1', 'x-app-lastver': '55601', 'x-lang': 'en_in',
+        'x-app-ver': '55201', 'x-app-real-ver': '55601', 'x-os-ver': '16', 'x-ostype': 'android',
         'x-auth-token': current_token, 
         'x-deviceid': device_id, # 👈 API ko wahi fixed ID jayegi
-        'x-olaparty-ver': '55201'
+        'x-olaparty-ver': '55601'
     }
     data = {'app': 'olaparty', 's_t': s_t_old, 'uid': uid, 'c_auth': c_auth, 'appId': 'ikxd'}
     
@@ -360,7 +360,7 @@ def run_single_bot(bot_num, account_ref, original_room_cid):
             
             headers = [
                 "X-App-Channel: official",
-                "X-DeviceType: Google",
+                "X-DeviceType: Sony",
                 "X-Sdk-Ver: 36",
                 "X-App-Name: olaparty",
                 "X-SimCIso: in",
@@ -369,8 +369,8 @@ def run_single_bot(bot_num, account_ref, original_room_cid):
                 "X-App-LastVer: ",
                 "X-Apk-Abi: abi64",
                 "X-Lang: en_in",
-                "X-App-Ver: 52303",
-                "X-App-Real-Ver: 52303",
+                "X-App-Ver: 55601",
+                "X-App-Real-Ver: 55601",
                 "X-Os-Ver: 16",
                 f"X-Auth-Token: {bot_token}",
                 "X-OsType: android",
@@ -378,7 +378,7 @@ def run_single_bot(bot_num, account_ref, original_room_cid):
                 f"X-DeviceId: {bot_device_id}", # 👈 Headers me bhi API ko wahi fixed ID jayegi
                 "X-Last-Seqid: 0",
                 "Origin: wss://i-875.olaparty.com",
-                "User-Agent: com.live.party/3185 (Linux; U; Android 16; en_IN; Pixal; Build/BP2A.250605.031.A3; Cronet/93.0.4533.0)"
+                "User-Agent: com.live.party/3185 (Linux; U; Android 16; en_IN; erection; Build/BP2A.250605.031.A3; Cronet/93.0.4533.0)"
             ]
             
             ws = websocket.WebSocketApp(bot_url, header=headers, on_open=on_open)
